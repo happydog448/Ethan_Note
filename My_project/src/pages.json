@@ -1,0 +1,12 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "我的空间" } },
+    { "path": "pages/module/list", "style": { "navigationStyle": "custom", "navigationBarTitleText": "内容列表" } },
+    { "path": "pages/editor/editor", "style": { "navigationStyle": "custom", "navigationBarTitleText": "编辑内容" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#f6f7ff",
+    "backgroundColor": "#f6f7ff"
+  }
+}
